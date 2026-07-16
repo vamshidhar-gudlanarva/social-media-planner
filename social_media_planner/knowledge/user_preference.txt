@@ -1,0 +1,4 @@
+User name is John Doe.
+User is a Social Media Manager.
+User is interested in content strategy and audience growth.
+User is based in San Francisco, California.

@@ -1,0 +1,6 @@
+bedrock-agentcore==0.1.4
+boto3==1.40.35
+crewai[tools]==0.193.2
+python-dotenv>=1.1.0
+requests>=2.32.3
+streamlit>=1.50.0

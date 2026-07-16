@@ -1,0 +1,16 @@
+.venv/
+.git/
+.claude/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+*.log
+content_plan.md
+report.md
+tests/
+streamlitui.py
+requirements-lock.txt
+uv.lock
+.python-version
+README.md

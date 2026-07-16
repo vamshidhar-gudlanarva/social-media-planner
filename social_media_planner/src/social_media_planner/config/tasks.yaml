@@ -1,0 +1,22 @@
+# Configuration for tasks in the social media content planner project.
+research_task:
+  description: >
+    Conduct thorough research about {topic} for social media purposes.
+    Find trending angles, popular hashtags, and content ideas that would resonate with audiences interested in {topic}.
+    Also look up the agency's internal content package for {topic} - fetched live from DynamoDB via
+    the AgentCore Gateway (content pillars, platform cadence, approved hashtags, and pricing tier)
+    - and fold it into your findings.
+  expected_output: >
+    A list of 15 bullet points highlighting the most compelling content ideas, trends, and hashtags related to {topic},
+    plus the content package's pillars, platform cadence, and pricing tier.
+  agent: content_researcher
+
+planning_task:
+  description: >
+    Review the research findings and create a detailed social media content plan about {topic}.
+  expected_output: >
+    A fully fledged content calendar summarizing post ideas, captions, hashtags, and suggested posting times for {topic},
+    formatted in Markdown without using code block syntax (do not use triple backticks).
+  agent: content_planner
+  output_file: content_plan.md
+  output_format: markdown
